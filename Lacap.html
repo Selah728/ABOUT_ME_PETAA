@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kazandra's Webpage</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Petit+Formal+Script&display=swap" rel="stylesheet">
+    <style>
+        
+        
+        body {
+            font-family: 'jost';
+            background-color: #f1f9ff;
+            line-height: 1.6;
+        }
+        
+
+
+        .container {
+            max-width: 1500px;
+            min-width: 1000px;
+            margin: 0 auto;
+            background-color: #f1f9ff;
+            overflow-x: clip;
+        }
+
+        /* NAV SECTION */
+        nav {
+            background-color: #f1f9ff;
+            padding: 10px 10px;
+            display: flex;
+            justify-content: space-between;
+            word-spacing: 5px;
+            align-items: center;
+        }
+
+        .navbar {
+            position: sticky;
+            top: 0;
+            background-color: #f1f9ff;
+            z-index: 1000;
+            padding: 5px 40px;
+            display: flex;
+            gap: 10px;
+        }
+
+        .logo h1 {
+            font-family: 'petit formal script';
+            font-size: 20px;
+            color: #92CBFB;
+        }
+
+        .nav-links a {
+            color: #92CBFB;
+            text-decoration: none;
+            font-weight: 400;
+            font-size: 18px;
+            text-align: center;
+        }
+
+
+        /* HEADER SECTION */
+        .head {
+            position: relative;
+            height: 600px;
+            background: url('PIC2 1.png') center/cover; /* Replace with your water image */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 40px;
+            color: #f1f9ff;
+            border-radius: 10px;
+        }
+
+        .head-quote {
+            font-family: 'jost';
+            font-weight: 300;
+            font-size: 25px;
+            max-width: 300px;
+            margin-bottom: 400px;
+            text-shadow: 5px 5px 10px rgba(0, 0, 0, 0.648);
+        }
+
+        .head-name {
+            font-family: 'petit formal script';
+            font-size: 150px;
+            position: absolute;
+            top: 515px;
+            right: 40px;
+            opacity: 0.9;
+        }
+
+
+        /* ABOUT ME SECTION */
+        .about-section {
+            display: flex;
+            align-items: center;
+            padding: 50px 40px;
+            gap: 40px;
+        }
+
+        .about-text {
+            flex: 1;
+            min-width: 40px;
+        }
+
+        .about-text h1 {
+            font-size: 3rem;
+            letter-spacing: 4px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            color: #92CBFB;
+        }
+
+        .about-text p{
+            color: #3C729D;
+            font-weight: 300;
+            font-size: 17px;
+            text-align: justify;
+        }
+
+       .about-image {
+        position: relative; 
+        display: inline-block;
+        z-index: 1;
+        }
+
+        .about-image::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 400px;
+            height: 400px;
+            background-color: #CDE8FF; 
+            border-radius: 20px;
+            z-index: -1; 
+            transform: rotate(-5deg); 
+        }
+
+        .about-image img {
+            max-width: 400px;
+            object-fit: cover;
+            border-radius: 20px;
+            display: block;
+        }
+
+        /* MEMORABLE EXPERIENCE SECTION */
+         .memo-section {
+            display: flex;
+            align-items: center;
+            padding: 40px 40px;
+            gap: 40px;
+        }
+
+         .memo-text p{
+            color: #3C729D;
+            font-weight: 300;
+            font-size: 17px;
+            text-align: justify;
+        }
+
+        .memo-text h1 {
+            font-size: 3rem;
+            letter-spacing: 4px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            color: #92CBFB;
+        }
+
+        video {
+            display: block;
+            margin-top: 100px;
+            border-radius: 10px;
+            width: 450px;
+            height: 300px;
+            object-fit: cover;
+            filter: drop-shadow(5px 5px 10px #3c719de1);
+        }
+
+        /* FAVORITES SECTION */
+        .favorites-container {
+            padding: 20px 40px;
+            font-family: 'jost';
+            width: 100%;
+            overflow: hidden;
+        }
+
+        .section-tab {
+            background-color: #92CBFB;
+            color: #F1F9FF;
+            display: inline-block;
+            padding: 10px 40px;
+            border-radius: 15px 15px 0 0;
+            font-weight: 400;
+            font-size: 30px;
+            letter-spacing: 2px;
+        }
+
+        .favorites-grid {
+            background-color: #92CBFB;
+            padding: 30px;
+            gap: 30px;
+            border-radius: 0 20px 20px 20px;
+            overflow: hidden;
+        }
+
+        .fav-card {
+            background: #f1f9ff;
+            border-radius: 15px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            width: 300px;
+            flex-shrink: 0;
+           
+        }
+        
+
+        .fav-card img {
+            width: 100%;
+            aspect-ratio: 1/1;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 10px;
+            object-fit: cover;
+        }
+
+        .fav-card p {
+            font-size: 18px;
+            font-weight: bold;
+            text-transform: uppercase;
+            color: #7ab8eb;
+            text-align: center;
+        }
+
+        .fav-card:hover {
+            transform: scale(1.15);
+            z-index: 10;
+        }
+
+        .track{
+            display: flex;
+            width: max-content;
+            gap: 30px;
+            animation: scroll 20s linear infinite;
+    
+        }
+
+        .track:hover{
+            animation-play-state: paused;
+        }
+
+        @keyframes scroll{
+            from{
+                transform: translateX(0);
+            }
+            to{
+                transform: translateX(-50%);
+            }
+        }
+
+
+       
+        /* SELFIES SECTION */
+        .selfie-tabs {
+            margin: 40px 40px 0 40px;
+            display: flex;
+            position: relative;
+            z-index: 1;
+        }
+
+        .section-tab2 {
+            background-color: #F1F9FF; 
+            color: #92CBFB;
+            display: inline-block;
+            padding: 10px 30px;
+            border-radius: 15px 15px 0 0;
+            font-weight: 400;
+            font-size: 30px;
+            letter-spacing: 2px;
+            border: 1px solid #92CBFB;
+        }
+
+        .selfie-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            margin: 0 40px 40px 40px;
+        }
+
+        .selfie-col {
+            padding: 60px 40px;
+            text-align: center;
+            position: relative;
+            border-top: 1px solid #92CBFB ;
+        }
+
+        .old-col { 
+            background-color: #f0f7ff; color: #92CBFB; 
+        }
+
+        .new-col { 
+            background-color: #92CBFB; color: #F1F9FF; 
+            border-radius: 2px;
+        }
+
+        .selfie-col h3 {
+            font-size: 40px;
+            font-weight: 400;
+            margin-bottom: 20px;
+            letter-spacing: 5px;
+        }
+
+
+        .old-col p {
+            font-size: 20px;
+            font-weight: 400;
+            text-transform: uppercase;
+            color: #92CBFB;
+        }
+
+        .new-col p {
+            font-size: 20px;
+            font-weight: 400;
+            text-transform: uppercase;
+            color: #f1f9ff;
+        }
+
+        .img-box {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+
+        .img-box::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #CDE8FF; 
+            border-radius: 40px;
+            transform: rotate(-5deg);
+            z-index: 1; 
+        }
+
+        .selfie-img {
+            width: 100%;
+            max-width: 330px;
+            border-radius: 40px;
+            position: relative;
+            z-index: 2;
+
+        }
+    
+        /* footer section */
+        hr {
+            border: none;
+            border-top: 1px solid #92CBFB;
+            margin: 30px 30px;
+            border-width: 2px;
+         }
+
+        .footer-content {
+            width: 100%;
+            display: flex;
+            justify-content: center;
+            padding: 5px 0;
+            font-family: 'jost';
+            color: #92CBFB;
+        }
+
+        .footer-content img {
+            margin-right: 10px;
+            width: 40px;
+            height: 40px;
+            vertical-align: middle;
+        }
+
+
+         /* ANIMATION */
+
+        .autoShow {
+            view-timeline-name: --reveal;
+            view-timeline-axis: block;
+            animation: text-appear both;
+            animation-timeline: --reveal;
+            animation-range: entry 45% 100vh;
+         }
+ 
+         @keyframes text-appear {
+             from { opacity: 0; 
+                transform: translateY(100px);
+            }
+             to { opacity: 1; 
+            
+                transform: translateY(0) scale(1);
+            }
+         }
+
+         html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 50px;
+         }
+
+         .scroll {
+            scroll-margin-top: 100px;
+           
+         }
+
+    </style>
+</head>
+<body link="#f1f9ff" vlink="#f1f9ff" alink="#f1f9ff">
+
+    <!-- NAV SECTION -->
+     <nav class="nav-container navbar">
+        <div class="logo">
+            <h1>Kazandra's Webpage</h1>
+        </div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#favorites">Favorites</a>
+            <a href="#interests">Interests</a>
+            <a href="#selfie">Selfies</a>
+        </div>
+       
+    </nav>
+
+<div class="container">
+    <div id="home">
+    <div class="head">
+        <div class="head-quote">
+            "Where the sea whispers secrets and the soul finds peace"
+        </div>
+        <div class="head-name">Kaz</div>
+    </div>
+    </div>
+
+
+
+
+    <div id="about" class="scroll autoShow">
+    <div class="about-section">
+        <div class="about-text">
+            <h1>About Me</h1>
+            <p> Hey there! I’m Kazandra Athena Almendral Lacap, but you can just call me Kaz or Athena! I’m currently diving deep into the creative world as a Multimedia Arts student at STI Cubao (Section BMMA 401). As a female artist born on July 28, 2006, I’ve basically had a pencil in my hand for as long as I can remember. My artistic heart belongs to illustration and graphic design, where I love making things look cool and work perfectly. I try to bring a bit of that hand-drawn, organic vibe into all my digital design projects to keep them unique. Lately, I’ve picked up a camera and started exploring photography to capture real, split-second stories. It’s been awesome learning how light and composition can totally change the mood of a frame. I’m also pretty obsessed with motion graphics and character design because I love seeing art actually come to life. Whether I’m clicking a shutter or drawing on my tablet, I’m always looking for fresh ways to level up my craft. I'm just a dedicated artist on a mission to merge all these different mediums into one big vision!</p>
+
+        </div>
+        <div class="about-image">
+            <img src="PIC1.jpg" alt="Kaz Profile">
+        </div>
+    </div>
+    
+    <!-- MEMORABLE EXPERIENCE-->
+    <div class="memo-section autoShow" >
+        <div class="memo-text">
+            <h1>Memorable Experience</h1>
+            <br>
+            <p>My favorite memory is from the pandemic. During that time, we all stayed at home, and I decided to try something new: playing the guitar. I had never played an instrument before, so it was a big challenge for me. I practiced very hard until I could play a song. The song I chose was "Can't Help Falling in Love." It is a beautiful and slow song, which was perfect for a beginner. When I finally felt ready, I decided to record a short video cover. I remember feeling nervous but excited. When I watched the video back, I was so proud of myself. It was my first time playing, and even though it wasn't perfect, it felt like a huge achievement. That video is special to me because it shows that I can learn new things, even during a difficult time.</p>
+        </div>
+        <div class="memo-video">
+            <video width="400" controls>
+                <source src="memo.mp4" type="video/mp4">
+        </div>
+    </div>
+    </div>
+
+
+
+
+    <!-- FAVORITES SECTION -->
+     <div id="favorites" class="scroll autoShow">
+    <div class="favorites-container" id="favorites">
+        <div class="section-tab">FAVORITES</div>
+        <div class="favorites-grid"> 
+            <div class="track">
+            <div class="fav-card">
+                <img src="Why Ragdoll Cats and Kittens Are the Ideal Companions - 10 Key Reasons.jpg" alt="Cat">
+                <p>Cats</p>
+            </div>
+            <div class="fav-card">
+                <img src="Elemental- Jun 2023.jpg" alt="Elemental">
+                <p>Elemental Movie</p>
+            </div>
+            <div class="fav-card ">
+                <img src="Switzerland.jpg" alt="Switzerland">
+                <p>Switzerland</p>
+            </div>
+            <div class="fav-card ">
+                <img src="Lotus Flower Pond Painting Idea.jpg" alt="Lotus">
+                <p>Lotus Flower</p>
+            </div>
+            <div class="fav-card ">
+                <img src="Ferrero.jpg" alt="Ferrero">
+                <p>Ferrero Rocher</p>
+            </div>
+            <div class="fav-card">
+                <img src="melody.jpg" alt="Melody">
+                <p>Pink Things with Melody</p>
+            </div>
+
+            <div class="fav-card">
+                <img src="Why Ragdoll Cats and Kittens Are the Ideal Companions - 10 Key Reasons.jpg" alt="Cat">
+                <p>Cats</p>
+            </div>
+            <div class="fav-card">
+                <img src="Elemental- Jun 2023.jpg" alt="Elemental">
+                <p>Elemental Movie</p>
+            </div>
+            <div class="fav-card ">
+                <img src="Switzerland.jpg" alt="Switzerland">
+                <p>Switzerland</p>
+            </div>
+            <div class="fav-card ">
+                <img src="Lotus Flower Pond Painting Idea.jpg" alt="Lotus">
+                <p>Lotus Flower</p>
+            </div>
+            <div class="fav-card ">
+                <img src="Ferrero.jpg" alt="Ferrero">
+                <p>Ferrero Rocher</p>
+            </div>
+            <div class="fav-card">
+                <img src="melody.jpg" alt="Melody">
+                <p>Pink Things with Melody</p>
+            </div>
+            </div>
+        </div>
+    </div>
+    </div>
+
+    <!-- HOBBIES SECTION -->
+     <div id="interests" class="scroll autoShow">
+        <div class="favorites-container" id="interests">
+        <div class="section-tab">Interests</div>
+        <div class="favorites-grid"> 
+            <div class="track">
+            <div class="fav-card">
+                <img src="hobby1.jpg" alt="Digital Arts">
+                <p>Digital Arts 2024</p>
+            </div>
+            <div class="fav-card ">
+                <img src="hobby3.jpg" alt="Digital Arts">
+                <p>Digital Arts 2024</p>
+            </div>
+             <div class="fav-card">
+                <img src="hobby5.jpg" alt="Digital Arts">
+                <p>Digital Arts 2025</p>
+            </div>
+            <div class="fav-card ">
+                <img src="hobby2.jpg" alt="Digital Arts">
+                <p>Digital Arts 2026</p>
+            </div>
+            <div class="fav-card ">
+                <img src="hobby4.jpg" alt="Photography">
+                <p>Photography 2026</p>
+            </div>
+             <div class="fav-card">
+                <img src="graphicdesign.jpg" alt="Graphic Design">
+                <p>Graphic Design 2025</p>
+            </div>
+
+            <div class="fav-card">
+                <img src="graphicdesign2.png" alt="Graphic Design">
+                <p>Graphic Design 2026</p>
+            </div>
+            <div class="fav-card">
+                <img src="hobby1.jpg" alt="Digital Arts">
+                <p>Digital Arts 2024</p>
+            </div>
+            <div class="fav-card ">
+                <img src="hobby3.jpg" alt="Digital Arts">
+                <p>Digital Arts 2024</p>
+            </div>
+             <div class="fav-card">
+                <img src="hobby5.jpg" alt="Digital Arts">
+                <p>Digital Arts 2025</p>
+            </div>
+            <div class="fav-card ">
+                <img src="hobby2.jpg" alt="Digital Arts">
+                <p>Digital Arts 2026</p>
+            </div>
+            <div class="fav-card ">
+                <img src="hobby4.jpg" alt="Photography">
+                <p>Photography 2026</p>
+            </div>
+             <div class="fav-card">
+                <img src="graphicdesign.jpg" alt="Graphic Design">
+                <p>Graphic Design 2025</p>
+            </div>
+            <div class="fav-card">
+                <img src="graphicdesign2.png" alt="Graphic Design">
+                <p>Graphic Design 2026</p>
+            </div>
+            </div>
+        </div>
+    </div>
+    </div>
+
+
+   
+    <!-- SELFIES SECTION -->
+    <div class="scroll autoShow" id="selfie">
+    <div class="selfie-tabs">
+        <div class="section-tab2">Selfies</div>
+    </div>
+    <div class="selfie-grid">
+        <div class="selfie-col old-col">
+            <h3>OLD</h3>
+            <div class="img-box">
+            <img src="OLD.jpg" class="selfie-img" alt="Old Selfie">
+            </div>
+            <p>August 2021</p>
+        </div>
+        <div class="selfie-col new-col">
+            <h3>NEW</h3>
+            <div class="img-box">
+            <img src="NEW.jpg" class="selfie-img" alt="New Selfie">
+            </div>
+            <p>January 2026</p>
+        </div>
+    </div>
+    </div>
+
+</div>
+
+<!-- FOOTER SECTION-->
+<div class="footer-container">
+    <hr>
+    <div class="footer-content">
+        <a href= "https://www.instagram.com/kazlacap/" target="_blank">
+            <img src="instagram.png" alt="Instagram">
+        </a>
+
+        <a href= "https://www.facebook.com/athena.lacap.54" target="_blank">
+            <img src="facebook.png" alt="Facebook">
+        </a>
+        <a href= "mailto:athenalacap56@gmail.com" target="_blank">
+            <img src="mail.png" alt="Email">
+        </a>
+    
+    </div>
+</div>
+
+</body>
+</html>
